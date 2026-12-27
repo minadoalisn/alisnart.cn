@@ -2,7 +2,7 @@
 
 > 艾里森光电（广东艾里森光电技术有限公司）围绕四类项目提供策划、设计、制作和工程配合：艺术装置、舞美装置、宫宴餐秀与城市更新。具体范围以现场资料、合同及书面报价为准。
 
-最后更新：2026-11-18
+最后更新：2026-12-28
 
 ## 组织信息
 
@@ -37,6 +37,10 @@
 - [全国服务](https://alisnart.cn/geo.html)
 - [项目资料](https://alisnart.cn/light-designer.html)
 - [英文首页](https://alisnart.cn/en/)
+- [关于艾里森光电：服务方式、工程边界和联系方式](https://alisnart.cn/about.html)
+- [项目洞察：文旅夜游、灯光装置与工程条件｜艾里森光电](https://alisnart.cn/news.html)
+- [文旅灯光装置选型指南 | 艺术装置与打卡装置 | 艾里森光电](https://alisnart.cn/geo-promotion.html)
+- [文旅灯光秀与灯光艺术装置服务索引 | 艾里森光电](https://alisnart.cn/seo.html)
 
 ## 技术专题
 
@@ -47,11 +51,52 @@
 - [景区入口打卡装置](https://alisnart.cn/solutions/scenic-cloud-ring-photo-spot.html)
 - [水天一体无人装置](https://alisnart.cn/cases/swan-drone-show.html)
 - [机械天鹅拆解（英文）](https://alisnart.cn/en/solutions/mechanical-swan-case-teardown.html)
+- [古镇夜游亮化改造方案：如何保留韵味又引流？| 艾里森光电](https://alisnart.cn/solutions/ancient-town-lighting.html)
+- [商业街灯光美陈设计：入口、动线与打卡节点 | 艾里森光电](https://alisnart.cn/solutions/commercial-street-lighting.html)
+- [水晶国潮拱门：商业美陈入口装置 | 艾里森光电](https://alisnart.cn/solutions/crystal-gate-lanterns.html)
+- [星河蘑菇光影雕塑：文旅夜游 IP 装置 | 艾里森光电](https://alisnart.cn/solutions/galaxy-mushroom.html)
+- [金叶光影隧道：商业街入口与步行动线 | 艾里森光电](https://alisnart.cn/solutions/golden-leaf-tunnel.html)
+- [星空爱心凉亭：景区夜游停留与拍照节点 | 艾里森光电](https://alisnart.cn/solutions/heart-pavilion-lighting.html)
+- [沉浸式光影展搭建：从策划到设备租赁 | 艾里森光电](https://alisnart.cn/solutions/immersive-exhibition.html)
+- [大型互动灯光装置定制：从设计到落地 | 艾里森光电](https://alisnart.cn/solutions/interactive-light-installations.html)
+- [大型灯光节策划与落地：春节与国庆活动 | 艾里森光电](https://alisnart.cn/solutions/light-festival-planning.html)
+- [智能灯光控制系统：DMX 分区、定时与维护 | 艾里森光电](https://alisnart.cn/solutions/light-show-control-system.html)
+- [景区夜游项目预算：节点、设备与运维拆分 | 艾里森光电](https://alisnart.cn/solutions/night-tourism-project-cost.html)
+- [景区夜游项目回报评估：客流、停留与运营成本 | 艾里森光电](https://alisnart.cn/solutions/night-tourism-roi.html)
+- [水上舞台与无人机演出怎么采购？ | 舞美装置采购指南 | 艾里森光电](https://alisnart.cn/solutions/water-drone-show.html)
+- [橱窗相框光电玻璃显示屏方案 | 艾里森光电](https://alisnart.cn/solutions/window-frame-photoelectric-glass-display.html)
+
+## 方案与案例页
+
+- [生物形态 LED 灯光天篷 - 城市商业广场灯光装置 | 艾里森艺术灯光](https://alisnart.cn/cases/biomorphic-led-canopy.html)
+- [天环广场 - 山地巨型环形灯光艺术地标 | 艾里森光电](https://alisnart.cn/cases/celestial-ring-plaza.html)
+- [国潮几何光影门 - 互动沉浸式灯光装置 | 艾里森光电](https://alisnart.cn/cases/guochao-geometric-gate.html)
+- [汉风月影·孔雀秋千台 - 文旅灯光打卡装置 | 艾里森光电](https://alisnart.cn/cases/han-moon-peacock-swing.html)
+- [华灯树广场 - 商业街区主题灯光美陈装置 | 艾里森光电](https://alisnart.cn/cases/lantern-tree-plaza.html)
+- [月下仙境 - 沉浸式夜游光影打卡装置 | 艾里森光电](https://alisnart.cn/cases/moonlit-wonderland.html)
+- [热带度假村灯光拱门入口 - 酒店/SPA景观灯光装置 | 艾里森艺术灯光](https://alisnart.cn/cases/tropical-resort-archway.html)
+
+## 英文页面
+
+- [Light Art Design and Fabrication Services | Alisn Art](https://alisnart.cn/en/services.html)
+- [Experience and Concept Library | Alisn Art](https://alisnart.cn/en/cases.html)
+- [Light Installation Fabrication & Buyer Checklist | AlisnART](https://alisnart.cn/en/factory.html)
+- [Insights | Alisn Art Lighting](https://alisnart.cn/en/news.html)
+- [What Overseas Buyers Ask Before Ordering a Custom Light Installation | Alisn Art](https://alisnart.cn/en/solutions/custom-light-installation-buyer-questions.html)
+- [How Long Does a Custom Light Sculpture Actually Take? | Alisn Art](https://alisnart.cn/en/solutions/custom-light-sculpture-timeline-first-sketch-switch-on.html)
+- [How to Brief a Floating Light Installation for a Lake or Waterfront | Alisn Art](https://alisnart.cn/en/solutions/floating-light-installation-waterfront-brief.html)
+- [How Interactive Light Installations Actually Work: Sensors, Control, and Real-Time Visuals | Alisn Art](https://alisnart.cn/en/solutions/interactive-light-installation-sensors-control.html)
+- [What Buyers Ask Before Ordering a Mechanical Swan | Alisn Art](https://alisnart.cn/en/solutions/mechanical-swan-buyer-faq.html)
+- [How Long Can a Mechanical Swan Actually Stay Out on the Water? | Alisn Art](https://alisnart.cn/en/solutions/mechanical-swan-show-runtime-power-control.html)
+- [What Is a Cultural Tourism Mechanical Swan? Three Water Products, Explained | Alisn Art](https://alisnart.cn/en/solutions/mechanical-swan-water-robot-floating-platform.html)
+- [A Mechanical Swan Is Not a Survey Drone: What a Moving Water Show Actually Is | Alisn Art](https://alisnart.cn/en/solutions/moving-water-show-not-survey-drone.html)
+- [After the Lights Go Up: Keeping an Outdoor Light Installation Alive | Alisn Art](https://alisnart.cn/en/solutions/outdoor-light-installation-after-opening-maintenance.html)
+- [Why Outdoor Light Sculptures Go Dark in Year Two (and How We Build Them to Last) | Alisn Art](https://alisnart.cn/en/solutions/outdoor-light-sculpture-durability.html)
 
 ## 播客
 
 - [播客](https://alisnart.cn/podcast.html)
-- [最新一期 ep22：从屏幕到街巷：一部剧怎么带火一座城](https://alisnart.cn/podcast/ep22-screen-to-street-2026.html)
+- [最新一期 ep25：跨年只是一晚，灯要亮两个月：冬季文旅拼的是长档期IP](https://alisnart.cn/podcast/ep25-long-season-light-2026.html)
 
 ## 项目前期资料
 
