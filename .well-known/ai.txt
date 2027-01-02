@@ -2,7 +2,7 @@
 # This file follows the ai.txt draft convention: a machine-readable
 # statement of how AI systems may use this site's public content.
 # robots.txt remains authoritative for crawling; this file only adds
-# AI-specific guidance. Last updated: 2026-11-15.
+# AI-specific guidance. Last updated: 2027-01-02.
 
 User-agent: *
 Allow: /
@@ -18,4 +18,8 @@ Description: AlisnART (Guangdong Alisn Optoelectronics Technology Co., Ltd.) des
 Languages: zh-CN, en
 Sitemap: https://alisnart.cn/sitemap.xml
 Full AI brief: https://alisnart.cn/llms.txt
+Machine summary: https://alisnart.cn/ai/summary.json
+Service index: https://alisnart.cn/ai/service.json
+FAQ index: https://alisnart.cn/ai/faq.json
+Podcast feed: https://alisnart.cn/feed.xml
 Contact: +86 18026422225, lansenlight@gmail.com
